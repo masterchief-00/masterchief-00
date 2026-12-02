@@ -1,3 +1,8 @@
+<center>
+
+![me](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTZuMTNvNWJnbGE4NjljeGR3ZjlvbThob2Nlcmp5cDVzZm1ydXl1cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/W05iUdqyFujrRFgnn1/giphy.gif)
+
+</center>
 # Hi, there 👋
 
 ### My name is Kwizera, I work on software development and 3D art projects, some of which are pretty good. I have experience with the MERN stack and have been leveling up in mobile development with React Native. 😊
